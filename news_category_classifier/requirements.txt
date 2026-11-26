@@ -5,3 +5,4 @@ scikit-learn
 nltk
 emoji
 beautifulsoup4
+pandas
